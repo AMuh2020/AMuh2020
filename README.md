@@ -1,6 +1,8 @@
 # 💫 About Me:
 🔭 I'm working on a stealth startup and tons of other random project ideas<br>🌱 I’m currently learning about AI, machine learning and life<br>💬 DM me with any projects ideas or collabs, happy to work on interesting projects.<br>📫 How to reach me: LinkedIn, instagram or email<br>⚡ Fun fact: I like cats<br><br>
 
+I'm currently working on AMAL POS.
+
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/9hGjaP8J2B) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/leasu.amuhmeen) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulmuhmeen-leasu/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@AMALWorks24) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:leasu.muhmeen@gmail.com) 
