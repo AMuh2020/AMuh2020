@@ -2,8 +2,8 @@
 
 I'm a Computer Science student at **Durham University** and a software engineer focused on offline-first mobile systems, distributed backends, and applied AI.
 
-- 🚀 **Currently Building:** [**AMAL POS**](https://amalpos.com/) — an offline-first mobile POS and inventory platform scaled to 110+ businesses globally and ₦60M+ in tracked inventory.
-- 📦 **Recently Open-Sourced:** [**GbeWa Delivery**](https://amalgbewa.com/) — a full-stack, real-time on-demand delivery ecosystem featuring Flutter user/driver apps ([`delivery_app`](https://github.com/AMuh2020/delivery_app)) and a Django + Channels + PostGIS backend ([`deliveryapp_backend`](https://github.com/AMuh2020/deliveryapp_backend)).
+- 🚀 **Currently Building:** [**AMAL POS**](https://amalpos.com/), an offline-first mobile POS and inventory platform scaled to 110+ businesses globally and ₦60M+ in tracked inventory.
+- 📦 **Recently Open-Sourced:** [**GbeWa Delivery**](https://amalgbewa.com/), a full-stack, real-time on-demand delivery ecosystem featuring Flutter user/driver apps ([`delivery_app`](https://github.com/AMuh2020/delivery_app)) and a Django + Channels + PostGIS backend ([`deliveryapp_backend`](https://github.com/AMuh2020/deliveryapp_backend)).
 - 🛠️ **Past Experience:** Software Engineering & Infrastructure Internships at **CGI**, **Matrix Energy**, and **Mercurie**, working across Go microservices, zero-trust mesh networking, and computer vision pipelines.
 - 💬 **Collaborations:** Always down to chat about distributed systems, startup engineering, or interesting side projects—feel free to reach out!
 - ⚡ **Fun Fact:** I like cats (and winning hackathons with games about rescuing them).
